@@ -1,0 +1,4 @@
+Fonts bundled with VOID CLIENT (all licensed under the SIL Open Font License 1.1, https://openfontlicense.org):
+- Sarabun        (c) Cadson Demak            https://fonts.google.com/specimen/Sarabun
+- Prompt         (c) Cadson Demak            https://fonts.google.com/specimen/Prompt
+- IBM Plex Sans Thai (c) IBM Corp.           https://fonts.google.com/specimen/IBM+Plex+Sans+Thai
